@@ -7,7 +7,7 @@
 A Software Package for Geochemical Modeling
 
 This is an updated version of [EQ3/6 Version 8.0a](https://www-gs.llnl.gov/energy-homeland-security/geochemistry)
-developed at Lawrence Livermore National Laboratories. The changes include:
+developed at Lawrence Livermore National Laboratory. The changes include:
 
 1. **Transitioning to Fortran 2008** though global state, per-routine files, `go to` and `COMMON`
    still linger.
@@ -55,9 +55,14 @@ which will place the files in `/opt/eq36`, e.g. `/opt/eq36/bin/eq3nr`.
 
 ## Licensing
 
-This repo includes the source files for [EQ3/6 v8.0a](https://www-gs.llnl.gov/energy-homeland-security/geochemistry),
-a software package for geochemical modeling developed by Thomas Wolery at Lawrence Livermore National Laboratory under
-the [BSD 3-Clause License](https://github.com/39alpha/eq36/blob/main/EQ36_LICENSE).
+This repo is based on [EQ3/6 v8.0a](https://www-gs.llnl.gov/energy-homeland-security/geochemistry), a software
+package for geochemical modeling originally developed by Thomas Wolery at Lawrence Livermore National Laboratory and
+released under the [BSD 3-Clause License](LICENSE). Copyright for the original sources is held by The Regents of the
+University of California, Lawrence Livermore National Laboratory.
+
+Our modifications, described above, are copyright 39 Alpha Research and are released under the same
+[BSD 3-Clause License](LICENSE). This version is maintained by 39 Alpha Research and is not endorsed or supported by
+Lawrence Livermore National Laboratory.
 
 ## References
 
