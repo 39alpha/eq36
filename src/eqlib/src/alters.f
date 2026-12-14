@@ -167,7 +167,7 @@ c
                 go to 110
               endif
             enddo
-  110       if (cds .le. 0) then
+  110       if (cds .eq. 0) then
               call fmspnm(jlen,unam48,uspn56)
               write (noutpt,1010) uspn56(1:jlen)
               write (nttyo,1010) uspn56(1:jlen)
