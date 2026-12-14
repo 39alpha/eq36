@@ -182,7 +182,7 @@ subroutine alters(afcnst, apresg, axlks, cdrs, kxmod, narxmx, narxt, ndrs, ndrsm
                 end do
 
 110 continue
-                if (cds .le. 0) then
+                if (cds .eq. 0) then
                     call fmspnm(jlen, unam48, uspn56)
                     write (noutpt,1010) uspn56(1:jlen)
                     write (nttyo,1010) uspn56(1:jlen)
