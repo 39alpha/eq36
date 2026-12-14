@@ -215,7 +215,7 @@ c
           call fmspnm(jlen,unam48,uspn56)
           write (noutpt,1025) uspn56(1:jlen)
           write (nttyo,1025) uspn56(1:jlen)
- 1025     format(/" * Error- (EQLIB/alters) Can't find the species",
+ 1025     format(/" * Error - (EQLIB/alters) Can't find the species",
      $    /7x,a,', which is specified in an nxmod alter option.',
      $    ' Check to make sure',/7x,'that a species of this name',
      $    ' appears on the supporting data file.')
