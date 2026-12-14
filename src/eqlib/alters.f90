@@ -231,6 +231,7 @@ subroutine alters(afcnst, apresg, axlks, cdrs, kxmod, narxmx, narxt, ndrs, ndrsm
             write (noutpt,1025) uspn56(1:jlen)
             write (nttyo,1025) uspn56(1:jlen)
 1025 format(/" * Error - (EQLIB/alters) Can't find the species",/7x,a,', which is specified in an nxmod alter option.',' Check to make sure',/7x,'that a species of this name',' appears on the supporting data file.')
+            nerr = nerr + 1
 
             j2 = ilnobl(unam48(1:24))
 
