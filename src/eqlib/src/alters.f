@@ -219,6 +219,7 @@ c
      $    /7x,a,', which is specified in an nxmod alter option.',
      $    ' Check to make sure',/7x,'that a species of this name',
      $    ' appears on the supporting data file.')
+          nerr = nerr + 1
 c
           j2 = ilnobl(unam48(1:24))
           do np = 1,npt
